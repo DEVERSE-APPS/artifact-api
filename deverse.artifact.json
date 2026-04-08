@@ -1,0 +1,9 @@
+{
+  "id": "%%NAME%%",
+  "type": "api",
+  "path": "%%BASE_PATH%%",
+  "port": "%%PORT%%",
+  "dev": "bun --watch src/index.ts",
+  "build": null,
+  "publicDir": null
+}
